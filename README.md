@@ -40,3 +40,10 @@ NumberB (20) --/
 ```
 
 To extend it, create new node types with your own `Evaluate` logic (multiplication, subtraction, etc.) and connect them the same way.
+
+## 3D wire-art preview
+
+- `preview/Defaultio.html` — self-contained interactive 3D preview. Download or open it in a browser; drag to orbit, scroll to zoom, right-drag or Shift-drag to pan, and press **R** to reset.
+- `preview/Defaultio.obj` — OBJ line geometry for Blender or another 3D viewer.
+
+The preview was generated from `WireArts/Defaultio.acwire` in `Aurora-2004/LumberWireArts`. The source contains coordinate data only and is not executed by the preview.
